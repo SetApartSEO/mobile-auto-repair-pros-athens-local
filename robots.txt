@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://setapartseo.github.io/mobile-auto-repair-pros-athens-local/sitemap.xml
